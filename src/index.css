@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #0b0d12;
+  --color-rail: #0e1118;
+  --color-panel: #12161f;
+  --color-bubble: #1a2030;
+  --color-bubble-own: #2a2418;
+  --color-amber: #f5b942;
+  --color-amber-soft: #f5b9422e;
+  --color-ink: #e8eaef;
+  --color-muted: #8b93a7;
+  --color-line: #1e2433;
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #0b0d12;
+  color: #e8eaef;
+}
+
+#root {
+  max-width: none;
+  text-align: initial;
+  border: 0;
+  display: block;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(245, 185, 66, 0.28);
+  color: #e8eaef;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2a3144 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #2a3144;
+  border-radius: 999px;
+}
